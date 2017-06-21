@@ -1,2 +1,3 @@
 Welcome to the blog wiki!
-[[2017 summer]]
+
+* [[2017 summer]]

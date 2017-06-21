@@ -3,7 +3,7 @@
     - [[Basic Operation]]
 * 部署
     - [[windows部署docker]]
-    - [[docker Ubuntu安装软件]]
+    - [[安装软件]]
 
 
 

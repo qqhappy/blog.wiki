@@ -1,6 +1,6 @@
 # docker
 * 操作
-    - [[常用操作命令]]
+    - [[docker常用操作命令]]
 * 部署
     - [[windows部署docker]]
     - [[docker Ubuntu安装软件]]

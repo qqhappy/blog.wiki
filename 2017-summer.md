@@ -1,5 +1,4 @@
-# Don't worry, be Happy!  
-#### _留下脚印@summer 2017_
+
 ## Docker
 ### 简介
 * Docker可以运行在Linux，Mac，Windows操作系统之上。（版本有区别）。

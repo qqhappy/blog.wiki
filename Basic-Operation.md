@@ -6,13 +6,14 @@
     其他命令 — docker [info|version]
 
 * <font color=blue> `docker info` 查看docker信息。</font>
+* `docker ps`  
+docker ps  查看正在运行的容器  
+docker ps -a为查看所有的容器，包括已经停止的。
 * `docker run` 提供了Docker容器的创建到启动的功能。  
 举例  
 `# docker run --name qqhappy -i -t ubuntu /bin/bash`   
 --name 指定运行容器的名称  
 -i 容器的STDIN开启，标准输入功能  
 -t 创建的容器分配一个伪tty终端。
-* `docker ps`  
-docker ps  查看正在运行的容器
-docker ps -a为查看所有的容器，包括已经停止的。
-* ``
+* `docker start` 重新启动停止的容器。  
+  `docker stop` 停止容器。 

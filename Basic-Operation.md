@@ -6,7 +6,9 @@
     其他命令 — docker [info|version]
 ---
 * `docker info`   
-查看docker信息。
+查看docker信息。较为详细，包括容器数量，运行状态等。也包括软件版本，底层虚拟资源和系统等。  
+* `docker version`
+略  
 * `docker ps`  
 查看正在运行的容器  
 docker ps -a为查看所有的容器，包括已经停止的。

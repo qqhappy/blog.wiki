@@ -9,3 +9,9 @@
 > 	    <mirrorOf>central</mirrorOf>
 >     </mirror>
     
+### 阿里云Windows远程连接出现身份验证错误，要求的函数不正确”的报错
+> 这个问题解决起来非常简单，修改组策略中的一个配置就可以了。  
+> 在运行中输入gpedit.msc  
+> 然后打开计算机配置>管理模板>系统>凭据分配>加密Oracle修正.  
+> 选择启用,选择易受攻击.  
+> 以及 https://www.aliyunyouhui.com/xsjc/265.html  

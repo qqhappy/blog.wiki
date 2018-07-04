@@ -26,3 +26,21 @@
 `for /f %%i in ('findstr /i . List.txt 2^>nul') do dism /online /norestart /add-package:"C:\Windows\servicing\Packages\%%i"`  
 `pause`  
 管理员身份运行后，可使用组管理“gpedit.msc”  
+
+### [Win10远程桌面出现身份验证错误，由于CredSSP加密Oracle修正 解决方法](https://bbs.aliyun.com/simple/t578340.html)
+1.Windows10 专业版   
+Windows10专业版的用户可以通过修改组策略实现 
+路径如下： 
+运行(Win+R键)，输入gpedit.msc 
+本地组策略： 
+计算机配置>管理模板>系统>凭据分配>加密Oracle修正 
+选择“启用”并选择“易受攻击”。  
+2.Windows10家庭版   
+Windows10家庭版的用户，因为系统中没有组策略编辑器，需要修改注册表来实现。 
+注册表路径：HKLM\Software\Microsoft\Windows\CurrentVersion\Policies\System\CredSSP\Parameters  
+打开注册表，快捷输入 “regedit” 
+找文件夹 路径：HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System\CredSSP\Parameters 
+一般系统下，大概到了System后面再没有后面的路径，需要自行手动新建 
+先新建项“CredSSP”，然后在CredSSP下新建项“Parameters” 
+然后在“Parameters”下新建DWORD(32位)，名称为“AllowEncryptionOracle”，设置值为“2”。 
+然后进行尝试，如果不行，请重启一下自己的计算机。 
